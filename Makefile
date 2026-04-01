@@ -13,5 +13,8 @@ src/main.o: src/main.c include/my_lib.h
 src/my_lib.o: src/my_lib.c include/my_lib.h
 	$(CC) $(CFLAGS) -c src/my_lib.c -o src/my_lib.o
 
+dist:
+	tar -cvf archive.tar my_app
+
 clean:
 	rm -f src/main.o src/my_lib.o my_app
